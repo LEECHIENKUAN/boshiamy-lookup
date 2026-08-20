@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "嘸蝦米拆碼查詢",
+  "version": "1.0.0",
+  "description": "查詢中文字的嘸蝦米（Boshiamy）拆碼與字根。可在彈出視窗輸入，或選取網頁文字按右鍵查詢。",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "嘸蝦米拆碼",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["contextMenus", "scripting", "activeTab"]
+}

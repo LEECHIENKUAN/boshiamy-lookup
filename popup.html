@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="bar">
+    <span class="mark" aria-hidden="true">
+      <span class="cap">嘸</span><span class="cap">蝦</span><span class="cap">米</span>
+    </span>
+    <h1>拆碼查詢</h1>
+  </header>
+
+  <div class="field">
+    <input id="q" type="text" autocomplete="off" spellcheck="false"
+           placeholder="輸入或貼上要查的字…" autofocus>
+    <button id="clear" title="清除" aria-label="清除">×</button>
+  </div>
+
+  <main id="out" class="out" aria-live="polite">
+    <p class="hint">在上面輸入中文字，下面會顯示每個字的嘸蝦米拆碼。<br>點一下拆碼即可複製。</p>
+  </main>
+
+  <footer class="foot">
+    <span>全碼＝完整拆法・簡碼＝速記</span>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
